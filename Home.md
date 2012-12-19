@@ -12,7 +12,20 @@ Knockout.BindingConventions is a Convention Over Configuration library for Knock
 * [Template](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Template-convention)
 
 ### Adding own conventions
-It is possible to add your own conventions to the library, a word of advice, its most likely this part of the SDK will be rewritten to be more flexible so your own conventions might break.
+Its possible to add your own convention by adding a object to ko.bindingConventions.conventionBinders
+```javascript
+ko.bindingConventions.conventionBinders.inputEnable = {
+    rules: [function(name, element, bindings, unwrapped, type) { return type === "boolean" && element.tagName === "INPUT"; }],
+    apply: function(name, element, bindings, unwrapped, type, element, data) {
+        bindings.enable = data;
+    }
+};
+```
+Rules is an array of functions that all must return true for the convention to apply. Apply is a function that applies the convention.
+In the example above the custom convention will be starved by the built in input convention because it will bind the boolean to the checked binding. What you can do is to add a rule to the input convention like
+```javascript
+ko.bindingConventions.conventionBinders.input.rules.push(function(name, element, bindings, unwrapped, type) { type !== "boolean" });
+```
+This will change the input convention so it will no longer bind against booleans
 
-That said, just add your own convention by adding a function to _ko.bindingConventions.conventionBinders_
-The problem is that you cant change the rules for exiting conventions so its a good chance they will starve your rule so that it will never be applied, its this that I want to fix for next release.
+http://jsfiddle.net/gSAjH/
