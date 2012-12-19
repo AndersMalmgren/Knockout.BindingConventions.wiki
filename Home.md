@@ -8,3 +8,4 @@ Knockout.BindingConventions is a Convention Over Configuration library for Knock
 * [Button](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Button-convention)
 * [Input](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Input-convention)
 * [Options](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Options-convention)
+* [Foreach](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Foreach-convention)
