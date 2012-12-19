@@ -15,4 +15,4 @@ Knockout.BindingConventions is a Convention Over Configuration library for Knock
 It is possible to add your own conventions to the library, a word of advice, its most likely this part of the SDK will be rewritten to be more flexible so your own conventions might break.
 
 That said, just add your own convention by adding a function to _ko.bindingConventions.conventionBinders_
-The problem is that you cant change the rules for exiting conventions so its a good chance they will starve youre rule so that it will never be applied, its this that I want to fix for next release.
+The problem is that you cant change the rules for exiting conventions so its a good chance they will starve your rule so that it will never be applied, its this that I want to fix for next release.
