@@ -9,11 +9,10 @@ By convention the library will look for a template with the same name as the Vie
 <div data-name="subView"></div>
 
 <script id="SubTestView" type="text/html">
-    <span data-name="value"></span>
+   <span data-name="value"></span>
 </script>
-```html
-http://jsfiddle.net/xJL7u/
 ```
+http://jsfiddle.net/xJL7u/
 ### Note
 Javascript is a dynamic language so to find the type name of a ViewModel the library has to iterate the entire window object to find your constructor and then match that to the member of the parent. To make this process faster and more secure always specify your object root (Namespace). This way the library only needs to iterate your appslications object tree.
 ```javascript
