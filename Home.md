@@ -6,3 +6,4 @@ Knockout.BindingConventions is a Convention Over Configuration library for Knock
 * [Text](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Text-convention)
 * [Visible](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Visible-convention)
 * [Button](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Button-convention)
+* [Input](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Input-convention)
