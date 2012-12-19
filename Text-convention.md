@@ -8,3 +8,5 @@ Can be bound to all elements except inputs with the text convention
 ```html
 <span data-name="myString"></span>
 ```
+
+http://jsfiddle.net/YbRTT/
