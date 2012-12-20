@@ -3,7 +3,7 @@ All types of objects that satisfy the condition
 typeof obj !== "object" //Strings, booleans, etc
 ```
 
-Can be bound to all elements except inputs with the text convention
+Can be bound to all elements except inputs
 
 ```html
 <span data-name="myString"></span>
