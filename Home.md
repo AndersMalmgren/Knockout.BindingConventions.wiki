@@ -10,6 +10,7 @@ Knockout.BindingConventions is a Convention Over Configuration library for Knock
 * [Options](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Options-convention)
 * [Foreach](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Foreach-convention)
 * [Template](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Template-convention)
+* [With](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/With-convention)
 
 ### Adding own conventions
 Its possible to add your own convention by adding a object to ko.bindingConventions.conventionBinders
