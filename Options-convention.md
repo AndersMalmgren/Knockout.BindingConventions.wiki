@@ -12,4 +12,4 @@ TestViewModel = function() {
 ```
 http://jsfiddle.net/MDHCK/
 
-Options text can be bind using traditional data-binding
+Options text can be bound using traditional data-binding
