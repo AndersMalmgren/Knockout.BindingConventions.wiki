@@ -23,7 +23,7 @@ The type name finder should be able to find most kinds of JS Objects, if you use
 MyApp.MyViewModel = function() {
 };
 MyApp.MyViewModel.prototype {
-   **constructor: MyApp.MyViewModel**,
+   constructor: MyApp.MyViewModel,
    save: function() {
    }
 };
