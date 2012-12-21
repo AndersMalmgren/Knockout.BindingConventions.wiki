@@ -18,3 +18,16 @@ Javascript is a dynamic language so to find the type name of a ViewModel the lib
 ```javascript
 ko.bindingConventions.init({ roots: [MyApp] });
 ```
+The type name finder should be able to find most kinds of JS Objects, if you use prototype declared ViewModels be sure not to overwrite the constructor on the prototype object, correct syntax:
+```javascript
+MyApp.MyViewModel = function() {
+};
+MyApp.MyViewModel.prototype {
+   **constructor: MyApp.MyViewModel**,
+   save: function() {
+   }
+};
+```
+The type finder finds the correct type by comparing the constructor on your instance with the constructors it finds while iterating your object tree.
+
+If you are using a OO frame work make sure it not overwriting the constructor, this library is for example tested with the [Simple Javascript Inheritance](http://ejohn.org/blog/simple-javascript-inheritance/) and that library is overwriting the constructor to support OO and it breaks the type finder. In next release you will be able to supply a constructor comparer so that you can write your own logic to compare constructors.
