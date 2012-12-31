@@ -17,7 +17,7 @@ Its possible to add your own convention by adding a object to ko.bindingConventi
 ```javascript
 ko.bindingConventions.conventionBinders.inputEnable = {
     rules: [function(name, element, bindings, unwrapped, type) { return type === "boolean" && element.tagName === "INPUT"; }],
-    apply: function(name, element, bindings, unwrapped, type, element, data) {
+    apply: function(name, element, bindings, unwrapped, type, data) {
         bindings.enable = data;
     }
 };
