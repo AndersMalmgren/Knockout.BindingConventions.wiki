@@ -15,6 +15,6 @@ TestViewModel = function() {
 ```
 http://jsfiddle.net/3Ajnj/
 
-## Anchors
+### Anchors
 Anchor support is not built in to the library because enable and disabling of anchors are not supported by KO, here is a way of doing it
 http://jsfiddle.net/xCfQC/4/
