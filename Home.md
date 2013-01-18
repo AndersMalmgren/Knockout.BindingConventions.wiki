@@ -1,6 +1,12 @@
 # Welcome to the Knockout.BindingConventions wiki!
 
 Knockout.BindingConventions is a Convention Over Configuration library for KnockoutJS, many of the convention rules are borrowed from the excellent Caliburn.Micro framework for WPF.
+### The convention HTML5 attribute
+The library uses its own attribute, _data-name_. The value of the attribute specifies a member on the current binding context.
+```html
+<!-- firstName is a member on the ViewModel -->
+<span data-name="firstName"></span>
+```
 
 ### Built in conventions:
 * [Text](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Text-convention)
