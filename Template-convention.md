@@ -3,7 +3,7 @@ Any type of object or array of items where the item satisfy the condition
 typeof === "object" //Excluding strings, booleans, numbers, etc
 ```
 Can be bound to a arbitrary element but the element in question must not contain children.
-By convention the library will look for a template with the same name as the ViewModel minus the postfix 'ViewModel'. A model named _CustomerViewModel_ will be binded to a template named _CustomerView_.
+By convention the library will look for a template with the same name as the ViewModel minus the postfix 'Model'. A model named _CustomerViewModel_ will be binded to a template named _CustomerView_.
 
 ```html
 <div data-name="subView"></div>
