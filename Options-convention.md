@@ -13,9 +13,9 @@ TestViewModel = function() {
 http://jsfiddle.net/MDHCK/
 
 ### Note
-companies > selectedCompany
-classes > selectedClass
-items > selectedItem
+* companies > selectedCompany
+* classes > selectedClass
+* items > selectedItem
 
 
 ### Options text
