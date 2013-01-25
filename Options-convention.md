@@ -13,7 +13,10 @@ TestViewModel = function() {
 http://jsfiddle.net/MDHCK/
 
 ### Note
-If the array name is companies it will look for a selectedCompany
+companies > selectedCompany
+classes > selectedClass
+items > selectedItem
+
 
 ### Options text
 Options text can be bound using traditional data-binding
