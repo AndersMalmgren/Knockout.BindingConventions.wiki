@@ -12,4 +12,8 @@ TestViewModel = function() {
 ```
 http://jsfiddle.net/MDHCK/
 
+### Note
+If the array name is companies it will look for a selectedCompany
+
+### Options text
 Options text can be bound using traditional data-binding
