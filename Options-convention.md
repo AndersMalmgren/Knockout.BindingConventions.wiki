@@ -17,6 +17,17 @@ http://jsfiddle.net/MDHCK/
 * classes > selectedClass
 * items > selectedItem
 
+### Can select guard
+By convention the lib will look for a **canChangeSelected**Item
+```javascript
+TestViewModel = function() {
+    this.items = ["1", "2", "3"];
+    this.selectedItem = ko.observable();
+    this.canChangeSelectedItem = ko.observable(true);
+};
+```
+http://jsfiddle.net/MDHCK/1/
+
 
 ### Options text
 Options text can be bound using traditional data-binding
