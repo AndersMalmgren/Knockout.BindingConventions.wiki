@@ -5,3 +5,8 @@ Any type of object can be bound to input and textarea elements
 If the bound type is a boolean the input will be render as a checkbox
 
 http://jsfiddle.net/zKsve/
+
+### Can select guard
+By convention the lib will look for a **canChange**Item member
+
+http://jsfiddle.net/QzZPg/
