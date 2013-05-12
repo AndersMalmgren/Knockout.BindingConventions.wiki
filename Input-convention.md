@@ -7,6 +7,6 @@ If the bound type is a boolean the input will be render as a checkbox
 http://jsfiddle.net/zKsve/
 
 ### Can select guard
-By convention the lib will look for a **canChange**Item member
+By convention the lib will look for a **canChange**Value member
 
 http://jsfiddle.net/QzZPg/
