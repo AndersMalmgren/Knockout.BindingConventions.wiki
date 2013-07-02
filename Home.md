@@ -1,6 +1,12 @@
 # Welcome to the Knockout.BindingConventions wiki!
 
-Knockout.BindingConventions is a Convention Over Configuration library for KnockoutJS, many of the convention rules are borrowed from the excellent Caliburn.Micro framework for WPF.
+Knockout.BindingConventions is a Convention Over Configuration library for KnockoutJS, many of the convention rules are borrowed from the excellent Caliburn.Micro framework for XAML based applications.
+
+### Install using Nuget
+```
+Install-Package Knockout.BindingConventions
+```
+
 ### The convention HTML5 attribute
 The library uses its own attribute, _data-name_. The value of the attribute specifies a member on the current binding context.
 ```html
