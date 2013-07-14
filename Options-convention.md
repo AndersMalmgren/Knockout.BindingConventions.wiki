@@ -10,7 +10,7 @@ TestViewModel = function() {
     this.selectedItem = ko.observable();
 };
 ```
-http://jsfiddle.net/MDHCK/
+http://jsfiddle.net/MDHCK/2/
 
 ### Note
 * companies > selectedCompany
@@ -26,7 +26,7 @@ TestViewModel = function() {
     this.canChangeSelectedItem = ko.observable(true);
 };
 ```
-http://jsfiddle.net/MDHCK/1/
+http://jsfiddle.net/MDHCK/3/
 
 
 ### Options text
