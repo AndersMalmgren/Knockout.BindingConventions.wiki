@@ -13,7 +13,7 @@ TestViewModel = function() {
     this.canSave = ko.observable(true);    
 };
 ```
-http://jsfiddle.net/3Ajnj/
+http://jsfiddle.net/3Ajnj/1/
 
 ### Anchors
 Anchor support is not built in to the library because enable and disabling of anchors are not supported by KO, here is a way of doing it
@@ -46,4 +46,4 @@ Anchor support is not built in to the library because enable and disabling of an
         };
     })();
 ```
-http://jsfiddle.net/xCfQC/4/
+http://jsfiddle.net/xCfQC/9/
