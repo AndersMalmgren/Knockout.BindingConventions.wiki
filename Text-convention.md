@@ -9,4 +9,4 @@ Can be bound to all elements without inner html except inputs
 <span data-name="myString"></span>
 ```
 
-http://jsfiddle.net/YbRTT/
+http://jsfiddle.net/YbRTT/3/
