@@ -23,6 +23,7 @@ The library uses its own attribute, _data-name_. The value of the attribute spec
 * [Foreach](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Foreach-convention)
 * [Template](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Template-convention)
 * [With](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/With-convention)
+* [Image](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Image-convention)
 
 ### Adding own conventions
 Its possible to add your own convention by adding a object to ko.bindingConventions.conventionBinders
