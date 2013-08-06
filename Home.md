@@ -42,4 +42,4 @@ ko.bindingConventions.conventionBinders.input.rules.push(function(name, element,
 ```
 This will change the input convention so it will no longer bind against booleans
 
-http://jsfiddle.net/gSAjH/1/
+http://jsfiddle.net/gSAjH/4/
