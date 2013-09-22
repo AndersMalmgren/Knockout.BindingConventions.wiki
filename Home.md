@@ -14,6 +14,16 @@ The library uses its own attribute, _data-name_. The value of the attribute spec
 <span data-name="firstName"></span>
 ```
 
+You can also use $data to point out the current binding context
+```html
+<span data-name="$data"></span>
+```
+
+Pointing out child contexts are also valid
+```html
+<span data-name="selectedCustomer.name"></span>
+```
+
 ### Built in conventions:
 * [Text](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Text-convention)
 * [Visible](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Visible-convention)
