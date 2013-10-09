@@ -19,9 +19,9 @@ You can also use $data to point out the current binding context
 <span data-name="$data"></span>
 ```
 
-Pointing out child contexts are also valid
+Pointing out child contexts are also valid. It does not support that you change the parent(s) after binding. If you want that behaviour use the _with_ convention
 ```html
-<span data-name="selectedCustomer.name"></span>
+<span data-name="parent.child"></span>
 ```
 
 ### Built in conventions:
