@@ -26,7 +26,7 @@ TestViewModel = function() {
     this.canChangeSelectedItem = ko.observable(true);
 };
 ```
-http://jsfiddle.net/MDHCK/3/
+http://jsfiddle.net/MDHCK/4/
 
 
 ### Options text and caption
