@@ -30,4 +30,17 @@ http://jsfiddle.net/MDHCK/3/
 
 
 ### Options text
-Options text can be bound using traditional data-binding
+Options text can be bound using traditional data-binding or you can use this override.
+```javascript
+(function(ko) {
+    var orgOptionsApply = ko.bindingConventions.conventionBinders.options.apply;
+    ko.bindingConventions.conventionBinders.options.apply = function(name, element, bindings, options, type, data, viewModel) {
+        orgOptionsApply.apply(this, arguments);
+        
+        if (options[0]["name"]) {
+            bindings.optionsText = "name";
+        }
+    };
+}(window.ko));
+```
+http://jsfiddle.net/tKdf7/
