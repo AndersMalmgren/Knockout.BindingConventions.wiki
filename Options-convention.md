@@ -29,8 +29,8 @@ TestViewModel = function() {
 http://jsfiddle.net/MDHCK/3/
 
 
-### Options text
-Options text can be bound using traditional data-binding or you can use this override.
+### Options text and caption
+Options caption and text can be bound using traditional data-binding. For text you can use this override.
 ```javascript
 (function(ko) {
     var orgOptionsApply = ko.bindingConventions.conventionBinders.options.apply;
