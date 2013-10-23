@@ -53,3 +53,8 @@ ko.bindingConventions.conventionBinders.input.rules.push(function(name, element,
 This will change the input convention so it will no longer bind against booleans
 
 http://jsfiddle.net/gSAjH/4/
+
+### Performance
+Even though the library is doing a lot under the hood it does not introduce less performance
+
+http://jsperf.com/classic-ko-binding-vs-convention-binding
