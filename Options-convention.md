@@ -10,7 +10,7 @@ TestViewModel = function() {
     this.selectedItem = ko.observable();
 };
 ```
-http://jsfiddle.net/MDHCK/2/
+http://jsfiddle.net/MDHCK/5/
 
 ### Note
 * companies > selectedCompany
@@ -26,7 +26,7 @@ TestViewModel = function() {
     this.canChangeSelectedItem = ko.observable(true);
 };
 ```
-http://jsfiddle.net/MDHCK/4/
+http://jsfiddle.net/vRBGE/
 
 
 ### Options text and caption
@@ -43,4 +43,4 @@ Options caption and text can be bound using traditional data-binding. For text y
     };
 }(window.ko));
 ```
-http://jsfiddle.net/tKdf7/
+http://jsfiddle.net/tKdf7/1/
