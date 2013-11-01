@@ -10,4 +10,4 @@ Can be bound to a arbitrary element but the element in question must contain chi
     <span data-name="name"></span>
 </div>
 ```
-http://jsfiddle.net/C5sGY/4/
+http://jsfiddle.net/C5sGY/5/
