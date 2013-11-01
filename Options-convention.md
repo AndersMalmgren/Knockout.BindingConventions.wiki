@@ -38,7 +38,7 @@ Options caption and text can be bound using traditional data-binding. For text y
         orgOptionsApply.apply(this, arguments);
         
         if (options[0]["name"]) {
-            bindings.optionsText = "name";
+            bindings.optionsText = function() { return "name"; };
         }
     };
 }(window.ko));
