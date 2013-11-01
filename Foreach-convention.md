@@ -6,4 +6,4 @@ Any object of type array including observableArray can be bound to a arbitrary e
 </div>
 ```
 
-http://jsfiddle.net/tvRxE/2/
+http://jsfiddle.net/tvRxE/3/
