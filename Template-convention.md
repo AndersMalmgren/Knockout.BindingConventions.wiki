@@ -12,7 +12,7 @@ By convention the library will look for a template with the same name as the Vie
    <span data-name="value"></span>
 </script>
 ```
-http://jsfiddle.net/xJL7u/5/
+http://jsfiddle.net/xJL7u/11/
 ### Note
 Javascript is a dynamic language so to find the type name of a ViewModel the library has to iterate the entire window object to find your constructor and then match that to the member of the parent. To make this process faster and more secure always specify your object root (Namespace). This way the library only needs to iterate your applications object tree.
 ```javascript
