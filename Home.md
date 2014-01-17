@@ -57,4 +57,4 @@ http://jsfiddle.net/gSAjH/5/
 ### Performance
 Even though the library is doing a lot under the hood it does not perform slower than the classic binding provider 
 
-http://jsperf.com/classic-ko-binding-vs-convention-binding
+http://jsperf.com/classic-ko-binding-vs-convention-binding/2
