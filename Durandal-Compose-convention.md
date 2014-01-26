@@ -1,3 +1,6 @@
+_Knockout.BindingConventions_ works out of the box with durandal, but compose bindings does not. This snippet will enable the library to create Compose bindings.
+
+
 ```javascript
 (function(ko) {
     isViewOrModel = function(value) {
@@ -18,4 +21,5 @@
 })(ko);
 ```
 
-Above snippet will delete template convention and add a Compose convention. There limitations that you need to known about, if you want to supply it with a model or view url string the path most begin with "viewmodels/" or "views/".
+It will delete template convention and add a Compose convention. If you supply a object reference it will use that as a _ViewModel_.
+There limitations that you need to known about when using strings, if you want to supply it with a model or view-url string the path most begin with "viewmodels/" or "views/".
