@@ -22,4 +22,4 @@ _Knockout.BindingConventions_ works out of the box with durandal, but compose bi
 ```
 
 It will delete template convention and add a Compose convention. If you supply a object reference it will use that as a _ViewModel_.
-There limitations that you need to known about when using strings, if you want to supply it with a model or view-url string the path most begin with "viewmodels/" or "views/".
+There are limitations that you need to known about when using string with the compose convention, if you want to supply it with a model or view-url string the path most begin with "viewmodels/" or "views/". Otherwise the library cant tell if its a compose string or a normal string that should use the text convention.
