@@ -13,4 +13,4 @@ http://jsfiddle.net/YbRTT/5/
 
 ### Override text convention to do special formatting
 Number formatting with jQuery Globalize
-http://jsfiddle.net/9Mawd/
+http://jsfiddle.net/9Mawd/1/
