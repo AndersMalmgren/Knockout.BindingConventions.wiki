@@ -57,7 +57,7 @@ http://jsfiddle.net/gSAjH/5/
 ### Performance
 Even though the library is doing a lot under the hood it does not perform slower than the classic binding provider 
 
-http://jsperf.com/classic-ko-binding-vs-convention-binding/2
+http://jsperf.com/classic-ko-binding-vs-convention-binding/3
 
 ### Third party support
 * [Durandal](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Durandal-Compose-convention)
