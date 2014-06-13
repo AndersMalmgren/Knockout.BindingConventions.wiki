@@ -59,5 +59,8 @@ Even though the library is doing a lot under the hood it does not perform slower
 
 http://jsperf.com/classic-ko-binding-vs-convention-binding/3
 
+### Detailed blog about library
+If you want to get a deeper understanding how this library ticks, go [here](http://andersmalmgren.com/2014/02/21/convention-based-mvvm-with-knockout/)
+
 ### Third party support
 * [Durandal](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Durandal-Compose-convention)
