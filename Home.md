@@ -24,6 +24,9 @@ Pointing out child contexts are also valid. It does not support that you change 
 <span data-name="parent.child"></span>
 ```
 
+### Options
+You can override the default [Options](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Options)
+
 ### Built in conventions:
 * [Text](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Text-convention)
 * [Visible](https://github.com/AndersMalmgren/Knockout.BindingConventions/wiki/Visible-convention)
