@@ -1,0 +1,10 @@
+Before calling ko.applyBindings call ko.bindingConventions.init to set options
+
+```javascript
+ko.bindingConventions.init({ useTextInputBinding: true });
+```
+
+| Option | Default | Function |
+| roots| [window] | Used to define a list of root closures so that template convention can find ViewModels. |
+| excludeConstructorNames | ["Class"] | Some OO libraries override the constructor name. |
+| useTextInputBinding | false | Input convention will use textInput if this option is set to true |
