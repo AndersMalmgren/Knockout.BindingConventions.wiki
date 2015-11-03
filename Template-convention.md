@@ -36,3 +36,20 @@ If you are using a OO framework make sure it's not overwriting the constructor. 
 ```javascript
 ko.bindingConventions.init({ roots: [MyApp], excludeConstructorNames: ["Class"] });
 ```
+
+### Override view locator
+
+We have added the possibility to override the view locator from version 1.5.114 of the library.
+Its done like
+
+```javascript
+ko.bindingConventions.viewLocator.instance = {
+   init: function() {
+      //Optional init method, not required. Its called when library is initilized (When ko.applyBinding is called)
+   },
+   getView: function(viewModel) {
+      //Custom logic to get view name
+     return "DummyView";
+   }
+};
+```
